@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="800" viewBox="0 0 1440 800" fill="none">
+  <rect width="1440" height="800" rx="18" fill="#F7F8FA"/>
+  <path d="M18 0h222v800H18A18 18 0 0 1 0 782V18A18 18 0 0 1 18 0Z" fill="#fff"/>
+  <path d="M239.5 0v800" stroke="#E8EBEF"/>
+  <rect x="26" y="25" width="31" height="31" rx="9" fill="#4268E9"/>
+  <path d="m41.5 30 10 5.5v10l-10 5.5-10-5.5v-10l10-5.5Z" stroke="white" stroke-width="1.7"/>
+  <path d="m31.8 35.5 9.7 5.3 9.7-5.3m-9.7 5.3v10" stroke="white" stroke-width="1.7"/>
+  <text x="66" y="47" fill="#1D2735" font-family="Arial,sans-serif" font-size="21" font-weight="700">parcel<tspan fill="#4268E9">ops</tspan></text>
+  <rect x="18" y="82" width="204" height="58" rx="10" fill="white" stroke="#E8EBEF"/>
+  <rect x="29" y="94" width="34" height="34" rx="9" fill="#E5ECFF"/>
+  <text x="41" y="116" fill="#3558BD" font-family="Arial,sans-serif" font-size="14" font-weight="700">N</text>
+  <text x="72" y="105" fill="#263343" font-family="Arial,sans-serif" font-size="12" font-weight="700">Northstar Goods</text>
+  <text x="72" y="123" fill="#8A95A2" font-family="Arial,sans-serif" font-size="10">Operations team</text>
+  <rect x="18" y="167" width="203" height="40" rx="8" fill="#EEF2FF"/>
+  <text x="38" y="192" fill="#4268E9" font-family="Arial,sans-serif" font-size="14">▦</text>
+  <text x="62" y="192" fill="#4268E9" font-family="Arial,sans-serif" font-size="13" font-weight="700">Overview</text>
+  <text x="274" y="41" fill="#8793A1" font-family="Arial,sans-serif" font-size="12">Workspace</text>
+  <text x="338" y="41" fill="#C2C8CE" font-family="Arial,sans-serif" font-size="12">/</text>
+  <text x="353" y="41" fill="#354152" font-family="Arial,sans-serif" font-size="12" font-weight="700">Overview</text>
+  <rect x="1326" y="16" width="96" height="34" rx="7" fill="#4268E9"/>
+  <text x="1342" y="37" fill="white" font-family="Arial,sans-serif" font-size="12" font-weight="700">+ Add shipment</text>
+  <circle cx="275" cy="99" r="4" fill="#59AE88"/>
+  <text x="285" y="102" fill="#8894A1" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">MONDAY MORNING, MADE CLEARER</text>
+  <text x="274" y="139" fill="#1D2938" font-family="Arial,sans-serif" font-size="29" font-weight="700">Good morning, Jordan</text>
+  <text x="274" y="163" fill="#82909C" font-family="Arial,sans-serif" font-size="13">Here’s what’s happening across your shipments today.</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="274" y="188" width="264" height="127" rx="10" fill="white" stroke="#EAEDF0"/>
+    <text x="291" y="214" fill="#768391" font-size="11" font-weight="700">Active shipments</text>
+    <rect x="497" y="199" width="25" height="25" rx="7" fill="#EDF2FF"/>
+    <text x="505" y="216" fill="#5575DF" font-size="13">↗</text>
+    <text x="291" y="259" fill="#1F2C3B" font-size="28" font-weight="700">7</text>
+    <circle cx="295" cy="286" r="3" fill="#5B7BE2"/>
+    <text x="305" y="290" fill="#939DA8" font-size="10">Currently on the move</text>
+    <rect x="552" y="188" width="264" height="127" rx="10" fill="white" stroke="#EAEDF0"/>
+    <text x="569" y="214" fill="#768391" font-size="11" font-weight="700">Needs attention</text>
+    <rect x="775" y="199" width="25" height="25" rx="7" fill="#FFF0EF"/>
+    <text x="784" y="216" fill="#D46660" font-size="13">!</text>
+    <text x="569" y="259" fill="#1F2C3B" font-size="28" font-weight="700">3</text>
+    <circle cx="573" cy="286" r="3" fill="#DB7069"/>
+    <text x="583" y="290" fill="#939DA8" font-size="10">Exceptions and late arrivals</text>
+    <rect x="830" y="188" width="264" height="127" rx="10" fill="white" stroke="#EAEDF0"/>
+    <text x="847" y="214" fill="#768391" font-size="11" font-weight="700">Due today</text>
+    <rect x="1053" y="199" width="25" height="25" rx="7" fill="#FFF5E8"/>
+    <text x="1060" y="216" fill="#C58A35" font-size="13">◷</text>
+    <text x="847" y="259" fill="#1F2C3B" font-size="28" font-weight="700">2</text>
+    <circle cx="851" cy="286" r="3" fill="#D99A43"/>
+    <text x="861" y="290" fill="#939DA8" font-size="10">Promised delivery date</text>
+    <rect x="1108" y="188" width="264" height="127" rx="10" fill="white" stroke="#EAEDF0"/>
+    <text x="1125" y="214" fill="#768391" font-size="11" font-weight="700">On-time delivery rate</text>
+    <rect x="1331" y="199" width="25" height="25" rx="7" fill="#EAF6F0"/>
+    <text x="1338" y="216" fill="#48A67C" font-size="13">↗</text>
+    <text x="1125" y="259" fill="#1F2C3B" font-size="28" font-weight="700">100<tspan font-size="17">%</tspan></text>
+    <circle cx="1129" cy="286" r="3" fill="#59AD83"/>
+    <text x="1139" y="290" fill="#939DA8" font-size="10">Of delivered shipments</text>
+  </g>
+  <rect x="274" y="332" width="1098" height="66" rx="9" fill="#FFF9F0" stroke="#F5E4CE"/>
+  <rect x="290" y="348" width="34" height="34" rx="9" fill="#FFF0D9"/>
+  <path d="m307 355-8 15h16l-8-15Z" stroke="#BB7B27" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M307 360v4m0 2h.01" stroke="#BB7B27" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="337" y="359" fill="#735528" font-family="Arial,sans-serif" font-size="12" font-weight="700">3 shipments need a closer look</text>
+  <text x="337" y="378" fill="#7E8BA0" font-family="Arial,sans-serif" font-size="11">2 critical exceptions could affect a delivery promise.</text>
+  <text x="1270" y="369" fill="#5270D4" font-family="Arial,sans-serif" font-size="11" font-weight="700">Review shipments →</text>
+  <rect x="274" y="414" width="1098" height="355" rx="10" fill="white" stroke="#E9EDF0"/>
+  <text x="293" y="442" fill="#283444" font-family="Arial,sans-serif" font-size="16" font-weight="700">All shipments</text>
+  <text x="293" y="461" fill="#929CA7" font-family="Arial,sans-serif" font-size="11">A live view of every delivery in your workspace</text>
+  <text x="293" y="501" fill="#4666D2" font-family="Arial,sans-serif" font-size="11" font-weight="700">All</text>
+  <rect x="315" y="486" width="25" height="18" rx="9" fill="#EFF2FF"/>
+  <text x="323" y="499" fill="#5470D5" font-family="Arial,sans-serif" font-size="9">9</text>
+  <text x="358" y="501" fill="#8A95A1" font-family="Arial,sans-serif" font-size="11">Needs attention</text>
+  <text x="484" y="501" fill="#8A95A1" font-family="Arial,sans-serif" font-size="11">On track</text>
+  <rect x="930" y="480" width="220" height="31" rx="6" fill="white" stroke="#E8EBEF"/>
+  <text x="944" y="500" fill="#A0A9B3" font-family="Arial,sans-serif" font-size="11">⌕  Search shipments...</text>
+  <rect x="1159" y="480" width="136" height="31" rx="6" fill="white" stroke="#E8EBEF"/>
+  <text x="1171" y="500" fill="#6D7987" font-family="Arial,sans-serif" font-size="10">All carriers   ▾</text>
+  <rect x="274" y="521" width="1098" height="34" fill="#FBFCFD"/>
+  <path d="M274 555h1098M274 613h1098M274 671h1098M274 729h1098" stroke="#EDF0F2"/>
+  <g fill="#A0A9B2" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing=".7">
+    <text x="293" y="543">SHIPMENT</text><text x="547" y="543">DESTINATION</text><text x="747" y="543">CARRIER</text><text x="860" y="543">STATUS</text><text x="1008" y="543">DELIVERY DATE</text><text x="1177" y="543">RISK</text>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <rect x="293" y="568" width="29" height="29" rx="8" fill="#F5EEE7"/><text x="300" y="586" fill="#826443" font-size="9" font-weight="700">UP</text>
+    <text x="332" y="580" fill="#344152" font-size="11" font-weight="700">Olivia Chen</text><text x="332" y="594" fill="#98A2AD" font-size="9">1Z84X20A0391814201</text>
+    <text x="547" y="580" fill="#344152" font-size="11" font-weight="700">Austin, TX</text><text x="547" y="594" fill="#98A2AD" font-size="9">From Brooklyn, NY</text>
+    <text x="747" y="585" fill="#687584" font-size="10">UPS</text>
+    <rect x="860" y="571" width="79" height="19" rx="10" fill="#EFF4FF"/><text x="871" y="584" fill="#5773CE" font-size="9">• In transit</text>
+    <text x="1008" y="585" fill="#C65E57" font-size="10" font-weight="700">Dec 22</text>
+    <rect x="1177" y="571" width="61" height="19" rx="10" fill="#FFF4E7"/><text x="1187" y="584" fill="#AF741E" font-size="9">↗ At risk</text>
+    <rect x="293" y="626" width="29" height="29" rx="8" fill="#F0EBFB"/><text x="300" y="644" fill="#785DB4" font-size="9" font-weight="700">FE</text>
+    <text x="332" y="638" fill="#344152" font-size="11" font-weight="700">Ava Rodriguez</text><text x="332" y="652" fill="#98A2AD" font-size="9">61299904085720344182</text>
+    <text x="547" y="638" fill="#344152" font-size="11" font-weight="700">Portland, OR</text><text x="547" y="652" fill="#98A2AD" font-size="9">From Los Angeles, CA</text>
+    <text x="747" y="643" fill="#687584" font-size="10">FedEx</text>
+    <rect x="860" y="629" width="75" height="19" rx="10" fill="#FFF0ED"/><text x="871" y="642" fill="#CB645B" font-size="9">! Exception</text>
+    <text x="1008" y="643" fill="#C65E57" font-size="10" font-weight="700">Dec 23</text>
+    <rect x="1177" y="629" width="62" height="19" rx="10" fill="#FFF0ED"/><text x="1187" y="642" fill="#C95750" font-size="9">! Critical</text>
+    <rect x="293" y="684" width="29" height="29" rx="8" fill="#EDF2FC"/><text x="300" y="702" fill="#5D77B1" font-size="9" font-weight="700">US</text>
+    <text x="332" y="696" fill="#344152" font-size="11" font-weight="700">Sophia Patel</text><text x="332" y="710" fill="#98A2AD" font-size="9">9274890277000881145720</text>
+    <text x="547" y="696" fill="#344152" font-size="11" font-weight="700">Atlanta, GA</text><text x="547" y="710" fill="#98A2AD" font-size="9">From Miami, FL</text>
+    <text x="747" y="701" fill="#687584" font-size="10">USPS</text>
+    <rect x="860" y="687" width="79" height="19" rx="10" fill="#EFF4FF"/><text x="871" y="700" fill="#5773CE" font-size="9">• In transit</text>
+    <text x="1008" y="701" fill="#758190" font-size="10">Dec 22</text>
+    <rect x="1177" y="687" width="58" height="19" rx="10" fill="#FDF6E9"/><text x="1187" y="700" fill="#AE8849" font-size="9">◷ Watch</text>
+  </g>
+  <text x="293" y="750" fill="#969FAA" font-family="Arial,sans-serif" font-size="9">Showing 9 of 9 shipments</text>
+  <circle cx="1268" cy="747" r="3" fill="#5EB88F"/>
+  <text x="1277" y="750" fill="#969FAA" font-family="Arial,sans-serif" font-size="9">Updates saved on this device</text>
+</svg>
