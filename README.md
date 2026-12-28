@@ -2,7 +2,9 @@
 
 **A calmer control center for delivery operations.** ParcelOps helps small ecommerce teams spot shipments that could miss their promise, triage carrier exceptions, and keep their shipment list in one place.
 
-![ParcelOps shipment dashboard](docs/dashboard-preview.svg)
+![Illustrative ParcelOps shipment dashboard with summary cards and risk-ranked queue](docs/dashboard-preview.svg)
+
+*Design mockup, not a live carrier dashboard or measured operational result. Use the bundled synthetic demo below to see the running interface; card counts depend on the current local data and dates.*
 
 ## What it does
 
@@ -14,7 +16,7 @@
 
 ## Try it
 
-Requires Node.js 20+ for tests. The app itself has no runtime or build dependencies.
+Requires Git (or download the repository ZIP), a modern browser, Python 3 for the local static server, and Node.js 20+ only if you want to run tests. The app itself has no runtime or build dependencies; no `npm install`, API key, or backend is required.
 
 ```sh
 git clone https://github.com/haseeb0033/parcelops.git
@@ -23,7 +25,28 @@ npm test
 python3 -m http.server 4173
 ```
 
-Open [http://localhost:4173](http://localhost:4173). The app is static; any static file host can serve it.
+Open [http://localhost:4173](http://localhost:4173). The app is static; any static file host can serve it. On Windows, use `py -3 -m http.server 4173`; stop the server with Ctrl+C. Run from the repository root so the ES modules and styles load correctly.
+
+## Expected demo results
+
+On a fresh browser profile, the built-in synthetic dataset contains **9 shipments**. For a fixed demo date of 2026-12-28 (UTC), the current `makeDemoShipments` and `scoreShipment` rules produce 7 active shipments, 5 needing attention (3 critical + 2 at risk), 4 due that day and a 100% on-time rate from the **single** delivered example. This is a deterministic fixture check, not carrier telemetry or a performance claim; local date/time or edited data can change the dashboard.
+
+| Try this | Expected result |
+| --- | --- |
+| Open Overview on a fresh profile | Summary cards and a nine-row synthetic shipment queue with risk labels. |
+| Open Exceptions / Needs attention | The queue contains only Critical or At risk records. |
+| Search for a tracking ID | Only matching shipments appear; Clear filters restores the current queue. |
+| Import the one-row CSV example below | `DEMO-001` is added with Critical priority; re-import updates that tracking ID instead of duplicating it. |
+| Export shipments | A CSV with tracking and all supported fields downloads; it can be imported again. |
+
+Save this synthetic sample as `demo.csv` and import it using **Import CSV**. The explicit exception status remains Critical independently of the dates.
+
+```csv
+Tracking,Status,ETA,Promised
+DEMO-001,Exception,2027-01-02,2027-01-02
+```
+
+A fresh isolated JavaScript execution of the published domain module parsed this row with the expected placeholders and round-tripped the nine demo records through CSV. This checks the domain functions rather than the whole browser interface.
 
 ## Importing shipment data
 
@@ -43,7 +66,7 @@ Choose **Import CSV** and upload a file smaller than 2 MB. A `Tracking` or `Trac
 | `shippedAt` | Shipped At, Ship Date |
 | `lastEvent` | Last Event, Event, Last Update |
 
-Dates should use `YYYY-MM-DD`. Missing optional fields receive safe, visible placeholders; a missing tracking number or malformed CSV rejects the import. Re-importing a tracking number updates that shipment instead of creating a duplicate. Export includes all supported fields.
+Dates should use `YYYY-MM-DD`. Missing optional fields receive visible placeholders; an omitted ETA or promise copies the other if available, and missing or invalid dates are marked Check dates. A missing tracking number or malformed CSV rejects the import. Re-importing a tracking number updates that shipment instead of creating a duplicate. Export includes all supported fields.
 
 ## Risk rules
 
