@@ -1,5 +1,11 @@
 # ParcelOps
 
+## Live demo
+
+[Open the live demo](https://haseeb0033.github.io/parcelops/)
+
+Actual browser-local demo. Synthetic fixture risk filtering verified (5 of 9 rows); not a live carrier connection.
+
 **A calmer control center for delivery operations.** ParcelOps helps small ecommerce teams spot shipments that could miss their promise, triage carrier exceptions, and keep their shipment list in one place.
 
 ![Illustrative ParcelOps shipment dashboard with summary cards and risk-ranked queue](docs/dashboard-preview.svg)
